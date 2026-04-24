@@ -1,0 +1,21 @@
+customer_id,age,income,employment_status,loan_amount,credit_score,defaulted
+1,25,50000,employed,20000,650,0
+2,40,80000,self-employed,30000,720,0
+3,35,,employed,25000,680,0
+4,29,30000,unemployed,15000,550,1
+5,50,120000,employed,50000,800,0
+6,23,20000,student,10000,500,1
+7,45,90000,employed,40000,750,0
+8,38,NaN,employed,35000,710,0
+9,31,60000,self employed,28000,690,0
+10,28,25000,unemployed,12000,520,1
+11,60,150000,employed,60000,820,0
+12,22,18000,student,9000,480,1
+13,48,110000,employed,45000,790,0
+14,33,70000,employed,30000,710,0
+15,36,65000,employed,loan_pending,700,0
+16,41,85000,employed,38000,740,0
+17,27,27000,unemployed,14000,530,1
+18,39,92000,employed,42000,760,0
+19,30,58000,self-employed,26000,680,0
+20,34,72000,employed,31000,705,0
